@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+pydantic-settings
+sqlalchemy>=2
+httpx
+apscheduler>=3.10,<4
+google-genai
+pypdf
+python-docx
+python-multipart
+python-dotenv
+scikit-learn
